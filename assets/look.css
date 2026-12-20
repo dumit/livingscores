@@ -1,0 +1,12 @@
+/* generated from content/site.json → look */
+:root{--bg:#e3dbce;--text:#4a1a24;--title:#701d2d;--muted:#7d4a50;--line:rgba(112,29,45,.6);--link:#701d2d;--panel:#d8cdbc;--guide:#701d2d;--guide-ink:#e3dbce;--head:Montserrat, "Gill Sans", "Trebuchet MS", sans-serif;--body:Montserrat, "Gill Sans", "Trebuchet MS", sans-serif;--tile:235px}
+html[data-palette="bestiary"]{--bg:#e3dbce;--text:#4a1a24;--title:#701d2d;--muted:#7d4a50;--line:rgba(112,29,45,.6);--link:#701d2d;--panel:#d8cdbc;--guide:#701d2d;--guide-ink:#e3dbce;}
+html[data-palette="forest"]{--bg:#193e37;--text:#ffffff;--title:#faffe8;--muted:#b5c1bf;--line:rgba(250,255,232,.55);--link:#d9f2c4;--panel:#30514b;--guide:#f0c75e;--guide-ink:#193e37;}
+html[data-palette="paper"]{--bg:#f3f1e7;--text:#1f2a26;--title:#1a4940;--muted:#5d6a64;--line:rgba(26,73,64,.45);--link:#1a4940;--panel:#e8e5d8;--guide:#8a3b12;--guide-ink:#fff8ec;}
+html[data-palette="night"]{--bg:#111413;--text:#e8ebe6;--title:#faffe8;--muted:#9aa39d;--line:rgba(255,255,255,.4);--link:#a8e0b8;--panel:#1b201e;--guide:#f0c75e;--guide-ink:#111413;}
+html[data-palette="contrast"]{--bg:#ffffff;--text:#000000;--title:#000000;--muted:#333333;--line:#000000;--link:#0000c8;--panel:#f0f0f0;--guide:#0000c8;--guide-ink:#ffffff;}
+html[data-font="bestiary"]{--head:Montserrat, "Gill Sans", "Trebuchet MS", sans-serif;--body:Montserrat, "Gill Sans", "Trebuchet MS", sans-serif;}
+html[data-font="serif"]{--head:Charter, "Iowan Old Style", Georgia, serif;--body:Charter, "Iowan Old Style", Georgia, serif;}
+html[data-font="sans"]{--head:system-ui, -apple-system, "Segoe UI", sans-serif;--body:system-ui, -apple-system, "Segoe UI", sans-serif;}
+html[data-font="readable"]{--head:"Atkinson Hyperlegible", Verdana, Tahoma, sans-serif;--body:"Atkinson Hyperlegible", Verdana, Tahoma, sans-serif;}
+html[data-font="mono"]{--head:ui-monospace, Menlo, Consolas, monospace;--body:ui-monospace, Menlo, Consolas, monospace;}
