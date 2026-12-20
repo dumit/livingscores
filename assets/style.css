@@ -122,6 +122,13 @@ a.chip:hover { border-color: var(--title); color: var(--title); }
 .prose blockquote { margin: 1.4em 0; padding: .8em 1.2em; border: 1px solid var(--line); background: var(--panel); }
 .prose blockquote > :first-child { margin-top: 0; } .prose blockquote > :last-child { margin-bottom: 0; }
 .prose img { border: 1px solid var(--line); padding: 4px; }
+/* a picture in the text with a size and place:  ![](photo.jpg){small left}   (tools/pictures.mjs) */
+.prose img.pic { height: auto; max-width: 100%; box-sizing: border-box; vertical-align: top; }
+.prose img.pic-left { float: left; margin: .35em 1.3em .7em 0; }
+.prose img.pic-right { float: right; margin: .35em 0 .7em 1.3em; }
+.prose img.pic-center { display: block; margin: 1.2em auto; }
+.prose :is(h2, h3, hr, .partsec, .fulltext) { clear: both; }
+@media (max-width: 520px) { .prose img:is(.pic-left, .pic-right) { max-width: 45%; } }
 .prose details { border-bottom: 1px solid var(--line); padding: .55em 0; }
 .prose details summary { cursor: pointer; color: var(--title); font-family: var(--head); font-size: 1.08rem; }
 .prose code { font-size: .9em; background: var(--panel); padding: .1em .3em; }
